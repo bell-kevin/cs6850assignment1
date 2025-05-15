@@ -48,6 +48,10 @@ To code remotely, I would recommend the following:
 
 Edit: May 12 10:30 PM. The starter code has two problems. 1) The loops had int i instead of uint64_t i, which are needed for iterating 100 million times. 2) The type punning section needed cleanup. It wasn't actually copying a 64-bit value, just redefining the pointer type.
 
+![p](https://github.com/bell-kevin/cs6850assignment1/blob/main/Screenshot%202025-05-14%20220825.png)
+
+![p](https://github.com/bell-kevin/cs6850assignment1/blob/main/Screenshot%202025-05-14%20220859.png)
+
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
 
